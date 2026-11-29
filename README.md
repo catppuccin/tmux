@@ -67,7 +67,7 @@ This method is recommended as TPM has some issues with name conflicts.
    ```
 
 1. Add the following line to your `tmux.conf` file:
-   `run ~/.config/tmux/plugins/catppuccin/tmux/catppuccin.tmux`.
+   `run ~/.config/tmux/plugins/catppuccin/catppuccin.tmux`.
 1. Reload Tmux by either restarting or reloading with `tmux source ~/.tmux.conf`.
 <!-- x-release-please-end -->
 
